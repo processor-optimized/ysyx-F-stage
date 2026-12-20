@@ -1,0 +1,796 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="NOT_2T"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="NOT_2T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="NOT_2T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(160,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(190,120)" name="Power"/>
+    <comp lib="0" loc="(190,160)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(190,200)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(190,240)" name="Ground"/>
+    <comp lib="0" loc="(200,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(160,180)" to="(170,180)"/>
+    <wire from="(170,140)" to="(170,180)"/>
+    <wire from="(170,180)" to="(170,220)"/>
+    <wire from="(190,160)" to="(190,180)"/>
+    <wire from="(190,180)" to="(190,200)"/>
+    <wire from="(190,180)" to="(200,180)"/>
+  </circuit>
+  <circuit name="NAND_4T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="NAND_4T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(180,170)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(180,210)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(210,140)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(230,100)" name="Power"/>
+    <comp lib="0" loc="(250,140)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(250,150)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(250,190)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(250,230)" name="Ground"/>
+    <comp lib="0" loc="(260,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(180,170)" to="(190,170)"/>
+    <wire from="(180,210)" to="(220,210)"/>
+    <wire from="(190,120)" to="(190,170)"/>
+    <wire from="(190,170)" to="(230,170)"/>
+    <wire from="(210,100)" to="(230,100)"/>
+    <wire from="(210,140)" to="(250,140)"/>
+    <wire from="(220,120)" to="(220,210)"/>
+    <wire from="(220,120)" to="(230,120)"/>
+    <wire from="(220,210)" to="(230,210)"/>
+    <wire from="(230,100)" to="(250,100)"/>
+    <wire from="(250,140)" to="(250,150)"/>
+    <wire from="(250,140)" to="(260,140)"/>
+  </circuit>
+  <circuit name="NOR_4T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="NOR_4T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(180,150)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(180,90)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(230,200)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(300,110)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(300,170)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(300,200)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(300,240)" name="Ground"/>
+    <comp lib="0" loc="(300,70)" name="Power"/>
+    <comp lib="0" loc="(320,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(180,150)" to="(250,150)"/>
+    <wire from="(190,90)" to="(200,90)"/>
+    <wire from="(200,220)" to="(210,220)"/>
+    <wire from="(200,90)" to="(200,220)"/>
+    <wire from="(200,90)" to="(280,90)"/>
+    <wire from="(230,180)" to="(230,200)"/>
+    <wire from="(230,180)" to="(300,180)"/>
+    <wire from="(230,240)" to="(300,240)"/>
+    <wire from="(250,150)" to="(250,220)"/>
+    <wire from="(250,150)" to="(280,150)"/>
+    <wire from="(250,220)" to="(280,220)"/>
+    <wire from="(300,110)" to="(300,130)"/>
+    <wire from="(300,170)" to="(300,180)"/>
+    <wire from="(300,180)" to="(300,200)"/>
+    <wire from="(300,180)" to="(320,180)"/>
+  </circuit>
+  <circuit name="Trans_Gate_2T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Trans_Gate_2T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(200,210)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(220,170)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="GS1"/>
+    </comp>
+    <comp lib="0" loc="(220,250)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+      <a name="label" val="GS2"/>
+    </comp>
+    <comp lib="0" loc="(240,190)" name="Transistor"/>
+    <comp lib="0" loc="(240,210)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(240,230)" name="Transistor">
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <wire from="(200,190)" to="(200,210)"/>
+    <wire from="(200,210)" to="(200,230)"/>
+    <wire from="(240,190)" to="(240,210)"/>
+    <wire from="(240,210)" to="(240,230)"/>
+  </circuit>
+  <circuit name="OR_6T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="OR_6T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(260,150)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(260,210)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(310,260)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(380,130)" name="Power"/>
+    <comp lib="0" loc="(380,170)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(380,230)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(380,260)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(380,300)" name="Ground"/>
+    <comp lib="0" loc="(420,180)" name="Power"/>
+    <comp lib="0" loc="(420,220)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(420,260)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(420,300)" name="Ground"/>
+    <comp lib="0" loc="(430,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(260,150)" to="(280,150)"/>
+    <wire from="(260,210)" to="(330,210)"/>
+    <wire from="(280,150)" to="(280,280)"/>
+    <wire from="(280,150)" to="(360,150)"/>
+    <wire from="(280,280)" to="(290,280)"/>
+    <wire from="(310,240)" to="(310,260)"/>
+    <wire from="(310,240)" to="(380,240)"/>
+    <wire from="(310,300)" to="(380,300)"/>
+    <wire from="(330,210)" to="(330,280)"/>
+    <wire from="(330,210)" to="(360,210)"/>
+    <wire from="(330,280)" to="(360,280)"/>
+    <wire from="(380,170)" to="(380,190)"/>
+    <wire from="(380,230)" to="(380,240)"/>
+    <wire from="(380,240)" to="(380,260)"/>
+    <wire from="(380,240)" to="(400,240)"/>
+    <wire from="(400,200)" to="(400,240)"/>
+    <wire from="(400,240)" to="(400,280)"/>
+    <wire from="(420,220)" to="(420,240)"/>
+    <wire from="(420,240)" to="(420,260)"/>
+    <wire from="(420,240)" to="(430,240)"/>
+  </circuit>
+  <circuit name="AND_6T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="AND_6T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(270,260)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(270,300)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(300,230)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(320,190)" name="Power"/>
+    <comp lib="0" loc="(340,230)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(340,240)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(340,280)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(340,320)" name="Ground"/>
+    <comp lib="0" loc="(380,170)" name="Power"/>
+    <comp lib="0" loc="(380,210)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(380,250)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(380,290)" name="Ground"/>
+    <comp lib="0" loc="(390,230)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(270,260)" to="(280,260)"/>
+    <wire from="(270,300)" to="(310,300)"/>
+    <wire from="(280,210)" to="(280,260)"/>
+    <wire from="(280,260)" to="(320,260)"/>
+    <wire from="(300,190)" to="(320,190)"/>
+    <wire from="(300,230)" to="(340,230)"/>
+    <wire from="(310,210)" to="(310,300)"/>
+    <wire from="(310,210)" to="(320,210)"/>
+    <wire from="(310,300)" to="(320,300)"/>
+    <wire from="(320,190)" to="(340,190)"/>
+    <wire from="(340,230)" to="(340,240)"/>
+    <wire from="(340,230)" to="(360,230)"/>
+    <wire from="(360,190)" to="(360,230)"/>
+    <wire from="(360,230)" to="(360,270)"/>
+    <wire from="(380,210)" to="(380,230)"/>
+    <wire from="(380,230)" to="(380,250)"/>
+    <wire from="(380,230)" to="(390,230)"/>
+  </circuit>
+  <circuit name="XOR_22T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="XOR_22T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(390,320)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(390,410)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(600,260)" name="Power"/>
+    <comp lib="0" loc="(600,300)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(600,340)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(600,380)" name="Ground"/>
+    <comp lib="0" loc="(600,530)" name="Power"/>
+    <comp lib="0" loc="(600,570)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(600,610)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(600,650)" name="Ground"/>
+    <comp lib="0" loc="(660,290)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(660,480)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(680,250)" name="Power"/>
+    <comp lib="0" loc="(680,440)" name="Power"/>
+    <comp lib="0" loc="(700,290)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(700,300)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(700,340)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(700,380)" name="Ground"/>
+    <comp lib="0" loc="(700,480)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(700,490)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(700,530)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(700,570)" name="Ground"/>
+    <comp lib="0" loc="(740,230)" name="Power"/>
+    <comp lib="0" loc="(740,270)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(740,310)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(740,350)" name="Ground"/>
+    <comp lib="0" loc="(740,420)" name="Power"/>
+    <comp lib="0" loc="(740,460)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(740,500)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(740,540)" name="Ground"/>
+    <comp lib="0" loc="(820,400)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(890,270)" name="Power"/>
+    <comp lib="0" loc="(890,310)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(890,370)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(890,400)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(890,440)" name="Ground"/>
+    <comp lib="0" loc="(930,320)" name="Power"/>
+    <comp lib="0" loc="(930,360)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(930,400)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(930,440)" name="Ground"/>
+    <comp lib="0" loc="(940,380)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(390,320)" to="(520,320)"/>
+    <wire from="(390,410)" to="(490,410)"/>
+    <wire from="(490,410)" to="(490,590)"/>
+    <wire from="(490,410)" to="(670,410)"/>
+    <wire from="(490,590)" to="(580,590)"/>
+    <wire from="(520,320)" to="(520,510)"/>
+    <wire from="(520,320)" to="(580,320)"/>
+    <wire from="(520,510)" to="(640,510)"/>
+    <wire from="(580,280)" to="(580,320)"/>
+    <wire from="(580,320)" to="(580,360)"/>
+    <wire from="(580,550)" to="(580,590)"/>
+    <wire from="(580,590)" to="(580,630)"/>
+    <wire from="(600,300)" to="(600,320)"/>
+    <wire from="(600,320)" to="(600,340)"/>
+    <wire from="(600,320)" to="(640,320)"/>
+    <wire from="(600,570)" to="(600,580)"/>
+    <wire from="(600,580)" to="(600,610)"/>
+    <wire from="(600,580)" to="(670,580)"/>
+    <wire from="(640,270)" to="(640,320)"/>
+    <wire from="(640,320)" to="(680,320)"/>
+    <wire from="(640,460)" to="(640,510)"/>
+    <wire from="(640,510)" to="(680,510)"/>
+    <wire from="(660,250)" to="(680,250)"/>
+    <wire from="(660,290)" to="(700,290)"/>
+    <wire from="(660,440)" to="(680,440)"/>
+    <wire from="(660,480)" to="(700,480)"/>
+    <wire from="(670,270)" to="(670,360)"/>
+    <wire from="(670,270)" to="(680,270)"/>
+    <wire from="(670,360)" to="(670,410)"/>
+    <wire from="(670,360)" to="(680,360)"/>
+    <wire from="(670,460)" to="(670,550)"/>
+    <wire from="(670,460)" to="(680,460)"/>
+    <wire from="(670,550)" to="(670,580)"/>
+    <wire from="(670,550)" to="(680,550)"/>
+    <wire from="(680,250)" to="(700,250)"/>
+    <wire from="(680,440)" to="(700,440)"/>
+    <wire from="(700,290)" to="(700,300)"/>
+    <wire from="(700,290)" to="(720,290)"/>
+    <wire from="(700,480)" to="(700,490)"/>
+    <wire from="(700,480)" to="(720,480)"/>
+    <wire from="(720,250)" to="(720,290)"/>
+    <wire from="(720,290)" to="(720,330)"/>
+    <wire from="(720,440)" to="(720,480)"/>
+    <wire from="(720,480)" to="(720,520)"/>
+    <wire from="(740,270)" to="(740,290)"/>
+    <wire from="(740,290)" to="(740,310)"/>
+    <wire from="(740,290)" to="(790,290)"/>
+    <wire from="(740,460)" to="(740,480)"/>
+    <wire from="(740,480)" to="(740,500)"/>
+    <wire from="(740,480)" to="(770,480)"/>
+    <wire from="(770,350)" to="(770,480)"/>
+    <wire from="(770,350)" to="(840,350)"/>
+    <wire from="(790,290)" to="(790,420)"/>
+    <wire from="(790,290)" to="(870,290)"/>
+    <wire from="(790,420)" to="(800,420)"/>
+    <wire from="(820,380)" to="(820,400)"/>
+    <wire from="(820,380)" to="(890,380)"/>
+    <wire from="(820,440)" to="(890,440)"/>
+    <wire from="(840,350)" to="(840,420)"/>
+    <wire from="(840,350)" to="(870,350)"/>
+    <wire from="(840,420)" to="(870,420)"/>
+    <wire from="(890,310)" to="(890,330)"/>
+    <wire from="(890,370)" to="(890,380)"/>
+    <wire from="(890,380)" to="(890,400)"/>
+    <wire from="(890,380)" to="(910,380)"/>
+    <wire from="(910,340)" to="(910,380)"/>
+    <wire from="(910,380)" to="(910,420)"/>
+    <wire from="(930,360)" to="(930,380)"/>
+    <wire from="(930,380)" to="(930,400)"/>
+    <wire from="(930,380)" to="(940,380)"/>
+  </circuit>
+  <circuit name="NXOR_24T">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="NXOR_24T"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(240,230)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(240,320)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(450,170)" name="Power"/>
+    <comp lib="0" loc="(450,210)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(450,250)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(450,290)" name="Ground"/>
+    <comp lib="0" loc="(450,440)" name="Power"/>
+    <comp lib="0" loc="(450,480)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(450,520)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(450,560)" name="Ground"/>
+    <comp lib="0" loc="(510,200)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(510,390)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(530,160)" name="Power"/>
+    <comp lib="0" loc="(530,350)" name="Power"/>
+    <comp lib="0" loc="(550,200)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(550,210)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(550,250)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(550,290)" name="Ground"/>
+    <comp lib="0" loc="(550,390)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(550,400)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(550,440)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(550,480)" name="Ground"/>
+    <comp lib="0" loc="(590,140)" name="Power"/>
+    <comp lib="0" loc="(590,180)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(590,220)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(590,260)" name="Ground"/>
+    <comp lib="0" loc="(590,330)" name="Power"/>
+    <comp lib="0" loc="(590,370)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(590,410)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(590,450)" name="Ground"/>
+    <comp lib="0" loc="(670,310)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(740,180)" name="Power"/>
+    <comp lib="0" loc="(740,220)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(740,280)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(740,310)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(740,350)" name="Ground"/>
+    <comp lib="0" loc="(780,230)" name="Power"/>
+    <comp lib="0" loc="(780,270)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(780,310)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(780,350)" name="Ground"/>
+    <comp lib="0" loc="(820,230)" name="Power"/>
+    <comp lib="0" loc="(820,270)" name="Transistor">
+      <a name="facing" val="south"/>
+      <a name="selloc" val="bl"/>
+    </comp>
+    <comp lib="0" loc="(820,310)" name="Transistor">
+      <a name="facing" val="north"/>
+      <a name="selloc" val="bl"/>
+      <a name="type" val="n"/>
+    </comp>
+    <comp lib="0" loc="(820,350)" name="Ground"/>
+    <comp lib="0" loc="(830,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Y"/>
+      <a name="type" val="output"/>
+    </comp>
+    <wire from="(240,230)" to="(370,230)"/>
+    <wire from="(240,320)" to="(340,320)"/>
+    <wire from="(340,320)" to="(340,500)"/>
+    <wire from="(340,320)" to="(520,320)"/>
+    <wire from="(340,500)" to="(430,500)"/>
+    <wire from="(370,230)" to="(370,420)"/>
+    <wire from="(370,230)" to="(430,230)"/>
+    <wire from="(370,420)" to="(490,420)"/>
+    <wire from="(430,190)" to="(430,230)"/>
+    <wire from="(430,230)" to="(430,270)"/>
+    <wire from="(430,460)" to="(430,500)"/>
+    <wire from="(430,500)" to="(430,540)"/>
+    <wire from="(450,210)" to="(450,230)"/>
+    <wire from="(450,230)" to="(450,250)"/>
+    <wire from="(450,230)" to="(490,230)"/>
+    <wire from="(450,480)" to="(450,490)"/>
+    <wire from="(450,490)" to="(450,520)"/>
+    <wire from="(450,490)" to="(520,490)"/>
+    <wire from="(490,180)" to="(490,230)"/>
+    <wire from="(490,230)" to="(530,230)"/>
+    <wire from="(490,370)" to="(490,420)"/>
+    <wire from="(490,420)" to="(530,420)"/>
+    <wire from="(510,160)" to="(530,160)"/>
+    <wire from="(510,200)" to="(550,200)"/>
+    <wire from="(510,350)" to="(530,350)"/>
+    <wire from="(510,390)" to="(550,390)"/>
+    <wire from="(520,180)" to="(520,270)"/>
+    <wire from="(520,180)" to="(530,180)"/>
+    <wire from="(520,270)" to="(520,320)"/>
+    <wire from="(520,270)" to="(530,270)"/>
+    <wire from="(520,370)" to="(520,460)"/>
+    <wire from="(520,370)" to="(530,370)"/>
+    <wire from="(520,460)" to="(520,490)"/>
+    <wire from="(520,460)" to="(530,460)"/>
+    <wire from="(530,160)" to="(550,160)"/>
+    <wire from="(530,350)" to="(550,350)"/>
+    <wire from="(550,200)" to="(550,210)"/>
+    <wire from="(550,200)" to="(570,200)"/>
+    <wire from="(550,390)" to="(550,400)"/>
+    <wire from="(550,390)" to="(570,390)"/>
+    <wire from="(570,160)" to="(570,200)"/>
+    <wire from="(570,200)" to="(570,240)"/>
+    <wire from="(570,350)" to="(570,390)"/>
+    <wire from="(570,390)" to="(570,430)"/>
+    <wire from="(590,180)" to="(590,200)"/>
+    <wire from="(590,200)" to="(590,220)"/>
+    <wire from="(590,200)" to="(640,200)"/>
+    <wire from="(590,370)" to="(590,390)"/>
+    <wire from="(590,390)" to="(590,410)"/>
+    <wire from="(590,390)" to="(620,390)"/>
+    <wire from="(620,260)" to="(620,390)"/>
+    <wire from="(620,260)" to="(690,260)"/>
+    <wire from="(640,200)" to="(640,330)"/>
+    <wire from="(640,200)" to="(720,200)"/>
+    <wire from="(640,330)" to="(650,330)"/>
+    <wire from="(670,290)" to="(670,310)"/>
+    <wire from="(670,290)" to="(740,290)"/>
+    <wire from="(670,350)" to="(740,350)"/>
+    <wire from="(690,260)" to="(690,330)"/>
+    <wire from="(690,260)" to="(720,260)"/>
+    <wire from="(690,330)" to="(720,330)"/>
+    <wire from="(740,220)" to="(740,240)"/>
+    <wire from="(740,280)" to="(740,290)"/>
+    <wire from="(740,290)" to="(740,310)"/>
+    <wire from="(740,290)" to="(760,290)"/>
+    <wire from="(760,250)" to="(760,290)"/>
+    <wire from="(760,290)" to="(760,330)"/>
+    <wire from="(780,270)" to="(780,290)"/>
+    <wire from="(780,290)" to="(780,310)"/>
+    <wire from="(780,290)" to="(800,290)"/>
+    <wire from="(800,250)" to="(800,290)"/>
+    <wire from="(800,290)" to="(800,330)"/>
+    <wire from="(820,270)" to="(820,290)"/>
+    <wire from="(820,290)" to="(820,310)"/>
+    <wire from="(820,290)" to="(830,290)"/>
+  </circuit>
+</project>
